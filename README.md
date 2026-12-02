@@ -86,4 +86,4 @@ The full reference list is in the `References` tab of the tracker.
 
 Built by Shamreen, a bioinformatics learner. Feedback and corrections are very welcome.
 
-**Contact:** [add email or LinkedIn]
+**Contact:** samreennoor09@gmail.com
